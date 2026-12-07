@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c2b">
+  <title>Flight Deck · Human Factors Study Lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar" aria-label="Study navigation">
+    <a href="#overview" class="brand"><span class="brand-icon" data-icon="plane"></span><span><strong>Flight Deck</strong><small>HUMAN FACTORS STUDY LAB</small></span></a>
+    <nav>
+      <p class="nav-label">WORKSPACE</p>
+      <a href="#overview" data-nav="overview"><span data-icon="grid"></span> Overview</a>
+      <a href="#lessons" data-nav="lessons"><span data-icon="book"></span> Lessons</a>
+      <a href="#flashcards" data-nav="flashcards"><span data-icon="cards"></span> Flashcards</a>
+      <a href="#quiz" data-nav="quiz"><span data-icon="target"></span> Practice quiz</a>
+      <p class="nav-label materials">RESOURCES</p>
+      <a href="#library" data-nav="library"><span data-icon="file"></span> PDF library</a>
+    </nav>
+    <div class="side-progress" id="side-progress"></div>
+    <footer class="sidebar-footer"><span data-icon="plane"></span> Aviation Human Factors</footer>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span class="breadcrumb">Study workspace <span aria-hidden="true">/</span> <strong id="breadcrumb">Overview</strong></span>
+      <button id="search-open" class="search-open" type="button"><span data-icon="search"></span><span>Search lessons</span><kbd>/</kbd></button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <form method="dialog" class="dialog-header"><h2 id="search-title">Search lessons</h2><button aria-label="Close search">×</button></form>
+    <label class="sr-only" for="search-input">Search lesson titles and notes</label>
+    <input id="search-input" type="search" placeholder="Try “automation” or “memory”">
+    <div id="search-results"></div>
+  </dialog>
+</body>
+</html>
